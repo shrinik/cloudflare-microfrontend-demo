@@ -1,0 +1,12 @@
+name = "demo-shell-worker"
+compatibility_date = "2026-03-01"
+
+[[routes]]
+pattern = "mfdemo.skudva.com"
+custom_domain = true
+
+[assets]
+directory = "dist"
+
+
+

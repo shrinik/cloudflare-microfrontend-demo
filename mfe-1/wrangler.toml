@@ -1,0 +1,12 @@
+name = "demo-mfe1-worker"
+compatibility_date = "2026-03-01"
+
+[[routes]]
+pattern = "mfdemo.skudva.com/mfe1/*"
+zone_name = "skudva.com"
+
+[assets]
+directory = "dist"
+
+
+
